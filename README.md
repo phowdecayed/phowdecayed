@@ -23,13 +23,3 @@ I find joy in the process of turning curiosity into comprehension. As a develope
 *   **Deepening:** Advanced software patterns and system architectures.
 *   **Exploring:** Modern frontend frameworks and robust backend APIs.
 *   **Reading:** Philosophical essays and tech whitepapers.
-
-### Analytics
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
-    <img src="./profile/stats-dark.svg" alt="GitHub Stats" height="150" />
-  </picture>
-</p>
-
