@@ -13,10 +13,10 @@ I find joy in the process of turning curiosity into comprehension. As a develope
 
 ### Tech Stack
 <p align="left">
-  <img src="https://img.shields.io/badge/PHP-1E1E1E?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/JavaScript-1E1E1E?style=flat-square&logo=javascript&logoColor=white" alt="JS" />
-  <img src="https://img.shields.io/badge/TypeScript-1E1E1E?style=flat-square&logo=typescript&logoColor=white" alt="TS" />
-  <img src="https://img.shields.io/badge/Python-1E1E1E?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="./profile/tech-stack/php.svg" alt="PHP" />
+  <img src="./profile/tech-stack/javascript.svg" alt="JavaScript" />
+  <img src="./profile/tech-stack/typescript.svg" alt="TypeScript" />
+  <img src="./profile/tech-stack/python.svg" alt="Python" />
 </p>
 
 ### Current Focus
